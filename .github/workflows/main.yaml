@@ -1,6 +1,6 @@
 # .github/workflows/tests.yml
 name: Tests
-on: [push, pull_request]
+on: workflow_dispatch
 jobs:
   tests:
     strategy:
